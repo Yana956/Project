@@ -2,6 +2,9 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/css/normalize.css">
     <link rel="stylesheet" href="/css/index.css">
     <title>Сборка компьютера</title>
@@ -19,12 +22,13 @@
                 <a href="#" class="header_link">Процесс работы</a>
                 <a href="#" class="header_link">Команда</a>
             </nav>
-            <button type="button" class="button header__button">Оставить заявку</button>
+            <button type="button" class="button header__button modal__button">Оставить заявку</button>
         </div>
     </div>
 </header>
 
 <main class="main">
+
     <section class="main__section">
         <div class="container">
             <h1 class="main__title">Собираем игровой ПК под ваш бюджет</h1>
@@ -51,13 +55,184 @@
                 </div>
 
             </div>
-            <button class="button main__section-button" type="button">Оставить заявку</button>
+            <button class="button main__section-button modal__button" type="button">Оставить заявку</button>
         </div>
 
         <div class="main-displayground">
             <img src="/img/pc-header.jpg" alt="">
         </div>
     </section>
+
+    <section class="work">
+        <div class="container">
+            <div class="work__wrap">
+
+                <div class="work__img">
+                    <img src="/img/comp.svg" alt="">
+                </div>
+
+                <div class="work__text">
+                    <h2 class="work__title">Чем мы занимаемся</h2>
+                    <p class="work__description">Помогаем сэкономить до 40% стоимости игрового компьютера без потери производительности.
+                        Подбираем мощные детали компьютера, заказываем у своих поставщиков или напрямую у производителей,
+                        чтобы сэкономить ваши деньги. Собираем мощный компьютер, на котором можно играть
+                        в любые современные игры и заниматься работой.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="process">
+
+        <div class="container">
+            <div class="process__wrap">
+
+                <div class="process__title">
+                    <div class="process__img">
+                        <img src="/img/command__logo.svg" alt="">
+                    </div>
+                    <h2 class="process__header">Процесс работы</h2>
+                </div>
+
+                <div class="process_description">Подробно рассказываем о том, как происходит сборка, от заявки до выдачи вашего заказа</div>
+
+                <div class="process__columns">
+
+                    <div class="process__item">
+                        <h3 class="process__work">Заявка</h3>
+                        <p class="process__text">Мы получаем вашу заявку, связываемся с вами для уточнения деталей,
+                            чтобы понять ваши ожидания от будущего компьютера.</p>
+                    </div>
+
+                    <div class="process__item">
+                        <h3 class="process__work">Подбор</h3>
+                        <p class="process__text">После оплаты подбираем комплектующие, которые дадут
+                            максимальную производительность. Заказываем их напрямую у поставщиков.</p>
+                    </div>
+
+                    <div class="process__item">
+                        <h3 class="process__work">Сборка</h3>
+                        <p class="process__text">Собираем компьютер, проводим стартовую диагностику, устанавливаем
+                            операционную систему и необходимые драйверы для работы.</p>
+                    </div>
+
+                    <div class="process__item">
+                        <h3 class="process__work">Выдача</h3>
+                        <p class="process__text">Отдаём компьютер вам в назначенный срок, проводим вместе тестирование,
+                            подписываем документы о выполнении работы и гарантии.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+    <section class="command">
+        <div class="container">
+            <div class="command__wrap">
+
+                <div class="process__title command__title">
+                    <div class="process__img">
+                        <img src="/img/command__logo.svg" alt="">
+                    </div>
+                    <h2 class="process__header command__header">Наша команда</h2>
+                </div>
+
+                <div class="command_people">
+
+                    <div class="command_person">
+                        <div class="command_img">
+                            <img src="/img/Ellipse%202.jpg" alt="">
+                        </div>
+                        <h3 class="command_name">Евгений Петров</h3>
+                        <div class="command_profession">Специалист по видеокартам</div>
+                        <a href="" class="button command__link">Биография</a>
+                    </div>
+
+                    <div class="command_person">
+                        <div class="command_img">
+                            <img src="/img/Ellipse%202%20(1).jpg" alt="">
+                        </div>
+                        <h3 class="command_name">Евгений Петров</h3>
+                        <div class="command_profession">Специалист по видеокартам</div>
+                        <a href="" class="button command__link">Биография</a>
+                    </div>
+
+                    <div class="command_person">
+                        <div class="command_img">
+                            <img src="/img/Ellipse%202%20(2).jpg" alt="">
+                        </div>
+                        <h3 class="command_name">Евгений Петров</h3>
+                        <div class="command_profession">Специалист по видеокартам</div>
+                        <a href="" class="button command__link">Биография</a>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="assembly">
+        <div class="container">
+            <div class="assembly__wrap">
+                <h2 class="assembly__header">Закажите свою уникальную сборку</h2>
+                <div class="assembly_description">Мы свяжемся с вами, чтобы уточнить детали заказа</div>
+                <button class="button assembly__button modal__button" type="button">Оставить заявку</button>
+
+                <div class="assembly__social">
+
+                    <div class="assembly_social_item">
+                        <img src="/img/vk.svg" alt="">
+                    </div>
+
+                    <div class="assembly_social_item">
+                        <img src="/img/youtube.svg" alt="">
+                    </div>
+
+                    <div class="assembly_social_item">
+                        <img src="/img/facebook.svg" alt="">
+                    </div>
+
+                    <div class="assembly_social_item">
+                        <img src="/img/instagram.svg" alt="">
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <form class="modal" action="#">
+        <div class="modal__iner">
+            <div class="modal__close">
+                <img src="/img/x.svg" alt="">
+            </div>
+            <h3 class="modal__header">Заявка на сборку ПК</h3>
+            <div class="modal__description">Мы свяжемся с вами, чтобы уточнить детали заказа</div>
+            <div class="modal__elements">
+
+                <div class="modal__item">
+                    <input type="text" class="modal__input" placeholder="Как вас зовут">
+                </div>
+
+                <div class="modal__item">
+                    <input type="tel" class="modal__input" placeholder="Номер телефона">
+                </div>
+
+                <div class="modal__item">
+                    <input type="email" class="modal__input" placeholder="Email">
+                </div>
+
+
+            </div>
+            <button type="submit" class=" button main__section-button">Отправить</button>
+        </div>
+    </form>
+
 </main>
+<script src="/js/index.js"></script>
 </body>
 </html>
